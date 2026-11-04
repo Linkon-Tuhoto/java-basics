@@ -17,8 +17,50 @@ These way of doing is suitable when you are using loops, eg For loop:
           }
 
 */
+/* 
+import java.util.Scanner;
+
+public class Arrays {
+    public static void main(String[] args) {
+        final int NEW_EMPLOYEES = 3; //Number of Employees
+
+        //Create an array to hold employees hours.
+        int[] hours = new int[NEW_EMPLOYEES];
+
+        //Create Scanner object for keyboard input
+        Scanner keyboard = new Scanner(System.in);
+
+        System.out.println("Enter the hours worked by " + NEW_EMPLOYEES + " employees.");
+
+        //et employee 1's hours
+        System.out.print("Employee 1: ");
+        hours[0] = keyboard.nextInt();
+
+        //Get employee 2's hours
+        System.out.print("Employee 2: ");
+        hours[1] = keyboard.nextInt();
+
+        //Get employee 3's hours
+        System.out.print("Employee 3: ");
+        hours[2] = keyboard.nextInt();
+
+        keyboard.close();
+    }
+}*/
+
+//my 7 class units lectures printing
 public class Arrays {
     public static void main(String[] args){
-        //suppose you want to print value of sixth array
-    };
+        final int UNITS = 7;
+
+        int[] units = new int[UNITS];
+        java.util.Scanner keyboard = new java.util.Scanner(System.in);
+        System.out.println("Enter the units for " + UNITS + " days");
+        for(int i=0; i<UNITS; i++){
+            System.out.print("Day " + (i+1) + ": ");
+            units[i] = keyboard.nextInt();
+        }
+        keyboard.close();
+    }
 }
+

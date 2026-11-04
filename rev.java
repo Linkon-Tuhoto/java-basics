@@ -1,4 +1,6 @@
 
+import java.util.Scanner;
+
 public class rev {
     //OPERATORS
     /*public static void main(String[] args){
@@ -131,7 +133,7 @@ public class rev {
         vowels[3]='o';
         vowels[4]='u';
 
-        System.out.println(Arrays.toString(vowels));
+        System.out.println(java.util.Arrays.toString(vowels));
         System.out.println(vowels.length);
     }*/
 
