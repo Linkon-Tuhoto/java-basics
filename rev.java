@@ -46,7 +46,7 @@ public class rev {
    }*/
 
     //User Inputting
-    /*public static void main(String[] args){
+    public static void main(String[] args){
         Scanner scanner = new Scanner(System.in);
 
         System.out.println("What is your name ?");//println has new character after end of line while print doesn't but youn can add \n
@@ -58,10 +58,10 @@ public class rev {
         System.out.println("My age is " + age);
 
         scanner.close();
-    }*/
+    }
 
         //Conditional Sentences
-        /*public static void main(String[] args) {
+       /* public static void main(String[] args) {
             Scanner scanner = new Scanner(System.in);
             
             System.out.println("Enter first number: ");
@@ -119,8 +119,8 @@ public class rev {
                 System.out.printf("%s is not supported operation \n", operation);
             } 
             scanner.close();
-        }
-        */
+        }*/
+        
 
     /*public static void main(String[] args){
         char vowels[] = new char[5];
@@ -139,7 +139,7 @@ public class rev {
 
     //ARRAYS
 
-    public static void main(String[] args){
+    /*public static void main(String[] args){
         int [][] grid = {
             {1,2,3},
             {4,5,6},
@@ -151,6 +151,6 @@ public class rev {
         };
         System.out.println();
     }
-    };
+    };*/
     
 }
