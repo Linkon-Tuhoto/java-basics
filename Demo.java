@@ -1,4 +1,3 @@
-import java.util.Scanner;
 public class Demo {
     /*public static void main (String[] args){
         int[] num = {50, 60, 80, 90, 20};
@@ -86,7 +85,7 @@ public class Demo {
             //x-stics of java:State,Behaviour, Identity
         
         //java program that accepts two numbers and calculates sum of all even numbers within the range
-        public static void main(String[] args){
+       /*  public static void main(String[] args){
             int a, b, sum = 0;
             Scanner number = new Scanner (System.in);
 
@@ -107,5 +106,17 @@ public class Demo {
 
             System.out.println("Sum of even numbers: " + sum);
             number.close();
+        };*/
+
+        //EXCEPTION HANDLERS
+        public static void main (String[] args){
+            try {
+                int result = 10 / 0;
+                System.out.println(result);
+            } catch (ArithmeticException) {
+                System.out.println("cannot divide by zero");
+            } finally{
+                System.out.println("Program completed");
+            }
         };
 }
