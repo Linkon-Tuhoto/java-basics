@@ -36,7 +36,7 @@ public class Demo {
         keyboard.close();
     }*/
 
-        public static void main(String[] args){
+       /* public static void main(String[] args){
             final int NUM_STUDENTS =4;
             int[] marks = new int[NUM_STUDENTS];
 
@@ -66,5 +66,19 @@ public class Demo {
             System.out.println("Average: " + average);
 
             keyboard.close();
+        }*/
+
+        //INHERITANCE
+        //Parent Class
+        class Animal {
+            void eat() {
+                System.out.ptintln("Animal eats");
+            }
+        }
+        //Child class
+        class Dog extends Animal {
+            void bark(){
+                System.out.println("Dog barks");
+            }
         }
 }
