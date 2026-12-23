@@ -70,15 +70,42 @@ public class Demo {
 
         //INHERITANCE
         //Parent Class
-        class Animal {
+        /*class Animal {
             void eat() {
                 System.out.ptintln("Animal eats");
             }
-        }
+        }*/
         //Child class
-        class Dog extends Animal {
+        /*class Dog extends Animal {
             void bark(){
                 System.out.println("Dog barks");
             }
-        }
+        }*/
+
+            //DATA ENCAPSULATION= Is the process of combining data and methods into a single unit(class) while restricting direct access to the internal data
+            //x-stics of java:State,Behaviour, Identity
+        
+        //java program that accepts two numbers and calculates sum of all even numbers within the range
+        public static void main(String[] args){
+            int a, b, sum = 0;
+            Scanner number = new Scanner (System.in);
+
+            System.out.println("Enter number a:");
+            a = number.nextInt();
+
+            System.out.println("Enter number b:");
+            b = number.nextInt();
+
+            int start = Math.min(a, b);
+            int end = Math.max(a, b);
+
+            for(int i = start; i <= end; i++){
+                if (i % 2 == 0){
+                    sum += i;
+                }
+            }
+
+            System.out.println("Sum of even numbers: " + sum);
+            number.close();
+        };
 }
